@@ -53,8 +53,8 @@ data         = ["BigQuery", "dbt", "pandas", "pytest", "SQL (CTEs, window functi
 
 ## 🏆 Highlights
 
-- 🔐 **MITRE Open Source Contributor** — CVE-2025-55315 case study for MITRE's secure coding repo
-- 🎓 **Linux Foundation OpenSSF Certified** — LFEL1012 Secure AI/ML-Driven Software Development
+- 🔐 **MITRE Open Source Contributor**: CVE-2025-55315 case study for MITRE's secure coding repo
+- 🎓 **Linux Foundation OpenSSF Certified**: LFEL1012 Secure AI/ML-Driven Software Development
 - ☁️ **AWS Cloud Practitioner** certified
 - 📊 **Tableau Data Visualization** certified
 
