@@ -1,14 +1,15 @@
 # Hi, I'm Yukta Batra 👋
 
 **MS Computer Science · George Mason University · May 2026**  
-📍 Fairfax, VA · Open to full-time SWE, Backend, Cloud, ML Engineering roles
+📍 Chicago, IL · Open to full-time SWE, Data Engineering, Backend, Cloud, ML Engineering roles
 
 ---
 
 ## 🚀 What I Build
 
-I build production-grade systems across the full stack — backend APIs, cloud infrastructure, AI pipelines, and deployed ML models.
+I build data pipelines, backend APIs, and AI applications, and I test and ship what I build.
 
+- 🏥 **Healthcare Data Pipeline**: Python ETL of CMS hospital data into BigQuery, dbt models with SCD Type 2 rating history across 4 years, partitioned incremental loads, 9 pytest tests and CI · [Repo](https://github.com/yukta31/healthcare-data-pipeline)
 - 🤖 **AI Resume Screener** — LLaMA 3.3 + FastAPI, analyzes resume-JD match with ATS keyword detection · [Live Demo](https://resume-screener-frontend-flame.vercel.app)
 - 🎓 **GMU SmartPatriot** — RAG pipeline aggregating 200+ university pages, <2s response latency · [Live](https://gmu-smartpatriot-4ozcrv5ss-yukta-s-projects.vercel.app)
 - 🌐 **Portfolio** — Full portfolio with all projects, blog, and resume · [yukta-batra.vercel.app](https://yukta-batra.vercel.app)
@@ -22,6 +23,7 @@ languages   = ["Python", "Java", "JavaScript", "TypeScript", "C++", "SQL"]
 frameworks  = ["Spring Boot", "FastAPI", "Node.js", "React", "Next.js"]
 ml_ai       = ["PyTorch", "TensorFlow", "Groq LLaMA", "RAG Pipelines", "CNN-LSTM"]
 cloud       = ["AWS (EC2/S3/RDS/Lambda)", "Docker", "Kubernetes", "GitHub Actions"]
+data         = ["BigQuery", "dbt", "pandas", "pytest", "SQL (CTEs, window functions)"]
 ```
 
 ---
@@ -30,11 +32,11 @@ cloud       = ["AWS (EC2/S3/RDS/Lambda)", "Docker", "Kubernetes", "GitHub Action
 
 | Project | Stack | Links |
 |---------|-------|-------|
+| **Healthcare Data Pipeline** | Python · BigQuery · dbt · SCD Type 2 · GitHub Actions | [Repo](https://github.com/yukta31/healthcare-data-pipeline) |
 | **AI Resume Screener** | Python · FastAPI · Groq LLaMA 3.3 · Vercel | [Repo](https://github.com/yukta31/resume-screener-backend) · [Live](https://resume-screener-frontend-flame.vercel.app) |
 | **GMU SmartPatriot** | Next.js · TypeScript · Groq · RAG · Cheerio | [Repo](https://github.com/yukta31/gmu-smartpatriot) · [Live](https://gmu-smartpatriot-4ozcrv5ss-yukta-s-projects.vercel.app) |
 | **HAR CNN-LSTM** | Python · PyTorch · IMU Data · 98% accuracy | [Repo](https://github.com/yukta31/har-cnn-lstm) |
 | **Network Address Manager** | C · AVL Trees · IPv4 · File I/O | [Repo](https://github.com/yukta31/network-address-manager) |
-| **Wine Quality Classifier** | Python · Custom Decision Tree from scratch | [Repo](https://github.com/yukta31/wine-quality-classifier) |
 | **Simulated Annealing** | Python · Combinatorial Testing · GMU CS580 | [Repo](https://github.com/yukta31/simulated-annealing-covering-arrays) |
 
 ---
