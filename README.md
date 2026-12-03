@@ -10,9 +10,9 @@
 I build data pipelines, backend APIs, and AI applications, and I test and ship what I build.
 
 - 🏥 **Healthcare Data Pipeline**: Python ETL of CMS hospital data into BigQuery, dbt models with SCD Type 2 rating history across 4 years, partitioned incremental loads, 9 pytest tests and CI · [Repo](https://github.com/yukta31/healthcare-data-pipeline)
-- 🤖 **AI Resume Screener** — LLaMA 3.3 + FastAPI, analyzes resume-JD match with ATS keyword detection · [Live Demo](https://resume-screener-frontend-flame.vercel.app)
-- 🎓 **GMU SmartPatriot** — RAG pipeline aggregating 200+ university pages, <2s response latency · [Live](https://gmu-smartpatriot-4ozcrv5ss-yukta-s-projects.vercel.app)
-- 🌐 **Portfolio** — Full portfolio with all projects, blog, and resume · [yukta-batra.vercel.app](https://yukta-batra.vercel.app)
+- 🤖 **AI Resume Screener**: LLaMA 3.3 + FastAPI, analyzes resume-JD match with ATS keyword detection · [Live Demo](https://resume-screener-frontend-flame.vercel.app)
+- 🎓 **GMU SmartPatriot**: RAG pipeline aggregating 200+ university pages, <2s response latency · [Live](https://gmu-smartpatriot-4ozcrv5ss-yukta-s-projects.vercel.app)
+- 🌐 **Portfolio**: Full portfolio with all projects, blog, and resume · [yukta-batra.vercel.app](https://yukta-batra.vercel.app)
 
 ---
 
