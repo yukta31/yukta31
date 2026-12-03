@@ -15,7 +15,6 @@ I build data pipelines, backend APIs, and AI applications, and I test and ship w
 - 🎓 **GMU SmartPatriot**: RAG pipeline aggregating 200+ university pages, <2s response latency · [Live](https://gmu-smartpatriot-4ozcrv5ss-yukta-s-projects.vercel.app)
 - 🏃 **HAR CNN-LSTM**: human activity recognition from smartphone sensor data in PyTorch, 98% accuracy across 14 activities · [Repo](https://github.com/yukta31/har-cnn-lstm)
 - ✈️ **Aviation Accident Analysis**: Tableau dashboards on 70+ years of NTSB data, showing fatal accident patterns by flight phase, weather, and aircraft type · [Repo](https://github.com/yukta31/aviation-accident-visualization)
-- 🌐 **Portfolio**: all projects, blog, and resume · [yukta-batra.vercel.app](https://yukta-batra.vercel.app)
 - 🌐 **Portfolio**: Full portfolio with all projects, blog, and resume · [yukta-batra.vercel.app](https://yukta-batra.vercel.app)
 
 ---
