@@ -1,7 +1,7 @@
 # Hi, I'm Yukta Batra 👋
 
 **MS Computer Science · George Mason University · May 2026**  
-📍 Chicago, IL · Open to full-time SWE, Data Engineering, Backend, Cloud, ML Engineering roles
+📍 Chicago, IL · Open to full-time Software Engineering (Backend / Full Stack), Data Engineering, and ML roles
 
 ---
 
